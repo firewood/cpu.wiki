@@ -1,3 +1,3 @@
-|Year|Name|Code-name|bits|Archi-tecture|New Inst-ructions|New Mech-anisms|Decoders|Execution Units|Pipe-lines|Tran-sistors|Power Con-sumption|
+|Year|Name|Code-name|bits|Archi-tecture|New Inst-ructions|New Mech-anisms|De-coders|Exe-cution Units|Pipe-lines|Tran-sistors|Power Con-sump-tion|
 |----|----|---------|----|-------------|----------------|--------------|--------|---------------|---------|-----------|-----------------|
 |1978|8086|         | 16 |            |                |              |   1    |      1        |    1    |           |                 |
