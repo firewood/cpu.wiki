@@ -1,4 +1,4 @@
-|Year|   Name      |bits|Archi-tecture|New Features        |Exe-cution Units    |Pipe-lines|Tran-sistors| Clock | TDP |
+|Year|   Name      |bits|Archi-tecture|New Features        |Exec Units          |Pipe-lines|Tran-sistors| Clock | TDP |
 |----|-------------|----|-------------|--------------------|--------------------|----------|------------|-------|-----|
 |1978|8086         | 16 |             |                    |         1          |    1     |            |  5MHz |     |
 |1982|80186        | 16 |             |ENTER, PUSHA, INS   |         1          |    1     |            |  5MHz |     |
